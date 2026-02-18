@@ -1,0 +1,5 @@
+{
+  "name": "Auditoria de Vínculos Familiares (DFW × Pensionistas)",
+  "description": "Uma ferramenta avançada para auditoria de benefícios, realizando cruzamentos inteligentes entre bases de pensionistas e declarações de família para identificar possíveis vínculos não declarados.",
+  "requestFramePermissions": []
+}
